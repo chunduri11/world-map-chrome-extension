@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "World Map Country Explorer",
+  "version": "1.0.0",
+  "description": "Click countries on a world map to view flag, population, and area.",
+  "action": {
+    "default_title": "World Map Country Explorer",
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "https://restcountries.com/*"
+  ]
+}

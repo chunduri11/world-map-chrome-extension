@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Map Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>World Map Explorer</h1>
+      <p class="hint">Click a country to view details.</p>
+
+      <div class="map-wrap">
+        <svg id="map" viewBox="0 0 1000 500" aria-label="World map"></svg>
+      </div>
+
+      <section id="country-card" class="card hidden" aria-live="polite">
+        <div class="card-header">
+          <img id="flag" alt="" />
+          <h2 id="country-name">Country</h2>
+        </div>
+        <p><strong>Population:</strong> <span id="population">-</span></p>
+        <p><strong>Area:</strong> <span id="area">-</span></p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
